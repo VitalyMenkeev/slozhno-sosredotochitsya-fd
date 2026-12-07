@@ -8,6 +8,29 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
+  position: relative;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset-block-end: 18px;
+  inset-inline-start: 2px;
+  width: 24px;
+  height: 24px;
+  border-inline-start: 1px solid #FF0070;
+  border-block-end: 1px solid #FF0070;
+}
+
+.page::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 2px;
+  inset-inline-end: 2px;
+  width: 24px;
+  height: 24px;
+  border-inline-end: 1px solid #FF0070;
+  border-block-start: 1px solid #FF0070;
 }
 
 .header {
@@ -28,7 +51,6 @@
   font-weight: 400;
   font-size: 18px;
   line-height: 25px;
-  /* letter-spacing: 0%; */
 }
 
 .header__decoration::after {
