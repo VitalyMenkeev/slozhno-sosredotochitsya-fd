@@ -1,66 +1,137 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 .page {
+  max-width: 1440px;
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  margin: 0;
+  padding: 10px;
   background-color: var(--page__background-color);
   background-image: var(--page__background-image);
+  background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat;
   background-attachment: fixed;
-  position: relative;
-}
-
-.page::before {
-  content: "";
-  position: absolute;
-  inset-block-end: 18px;
-  inset-inline-start: 2px;
-  width: 24px;
-  height: 24px;
-  border-inline-start: 1px solid #FF0070;
-  border-block-end: 1px solid #FF0070;
-}
-
-.page::after {
-  content: "";
-  position: absolute;
-  inset-block-start: 2px;
-  inset-inline-end: 2px;
-  width: 24px;
-  height: 24px;
-  border-inline-end: 1px solid #FF0070;
-  border-block-start: 1px solid #FF0070;
 }
 
 .header {
-  block-size: 100%;
-  min-block-size: 668px;
   display: grid;
-  position: relative;
+  grid-template-rows: 1fr min-content 1fr;
+  justify-items: end;
+  align-items: center;
+  height: 100vh;
+  min-height: 668px;
 }
 
 .header__decoration {
-  display: inline-block;
   position: absolute;
-  inset-block-start: 2px;
-  inset-inline-end: 10px;
-  text-transform: uppercase;
-  font-family: "IBM Plex Mono", sans-serif;
-  color: #FF0070;
+  display: inline-block;
+  color: #ff0070;
+  font-family: var(--font-family), sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 25px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+  inset-block-start: 0px;
+  inset-inline-end: 8px;
 }
 
 .header__decoration::after {
   content: "";
+  display: inline-block;
   width: 9px;
   height: 9px;
+  margin-right: 2px;
+  margin-left: 8px;
   border-radius: 50%;
-  box-shadow: 0px 0px 4px 2px #FF0070;
-  background-color: #FF0070;
-  display: inline-block;
-  margin-left: 10px;
   vertical-align: 2px;
+  box-shadow: 0px 0px 4px 2px #ff0070;
+  background-color: #ff0070;
+}
+
+.decorated-zone {
+  position: relative;
+}
+.decorated-zone::before {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-inline-start: 1px solid #ff0070;
+  border-block-end: 1px solid #ff0070;
+  inset-block-end: 20px;
+  inset-inline-start: 0px;
+}
+
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-inline-end: 1px solid #ff0070;
+  border-block-start: 1px solid #ff0070;
+  inset-block-start: 0px;
+  inset-inline-end: 0px;
+}
+
+.header__theme-menu {
+  align-self: center;
+}
+
+.header__theme-menu-list {
+  margin: 0;
+  margin-top: -22px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.header__theme-menu-item .header__theme-menu-button {
+  font-family: var(--font-family), sans-serif;
+}
+
+/* .header__theme-menu-list > li:not(:last-child) {
+  margin-bottom: 10px;
+} */
+
+.header__theme-menu-button {
+  border: none;
+  padding: 2px 13px;
+  color: #ff0070;
+  font-family: var(--font-family), sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 18px;
+  text-transform: lowercase;
+  background-color: transparent;
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid #ff0070;
+}
+
+.header__title {
+  margin: 0px;
+  margin-top: -15px;
+  color: #db00ff;
+  font-family: var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  letter-spacing: 0%;
+  text-shadow: 4px 4px 0 var(--accent-color);
+  
+}
+
+.title-decor {
+  align-self: center;
+  color: black;
+  font-family: var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+  background-color: #ff0070;
+  block-size: min-content;
+  margin-top: -5px;
 }
