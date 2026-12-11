@@ -4,7 +4,7 @@
 */
 .page {
   --page__background-image: url("../images/cover-image-dark.png");
-  --page__background-color: #000532;   /* усреднённый цвет фоновой картинки для предварительного показа */
+  --page__background-color: #000532; /* усреднённый цвет фоновой картинки для предварительного показа */
   --accent-color: #ff0070;
   --font-family: "IBM Plex Mono";
 }
