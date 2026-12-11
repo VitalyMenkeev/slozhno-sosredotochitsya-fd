@@ -135,6 +135,8 @@
 .section {
   padding: 0 0 50px 0;
   font-family: var(--font-family);
+  padding-bottom: 0px;
+  margin-block-end: 50px;
 }
 
 .section__title {
@@ -160,4 +162,9 @@
   font-weight: 400;
   font-size: 18px;
   line-height: 23.4px;
+}
+
+.text-normal {
+  font-weight: normal;
+  margin-block-start: 20px;
 }
