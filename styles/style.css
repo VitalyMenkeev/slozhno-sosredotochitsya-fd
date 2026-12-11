@@ -93,7 +93,7 @@
 }
 
 .header__theme-menu-button {
-  border: none;
+  border: 1px solid transparent;
   padding: 2px 13px;
   color: #ff0070;
   font-family: var(--font-family), sans-serif;
@@ -107,6 +107,19 @@
 .header__theme-menu-button_active {
   border: 1px solid #ff0070;
 }
+
+.header__theme-menu-button:hover {
+  border-color: rgba(255, 0, 112, 0.4);
+  color: #ff0070;
+}
+
+.header__theme-menu-button:focus-visible {
+  outline: none;
+  border-bottom: 1px solid #ff0070;
+}
+
+
+
 
 .header__title {
   margin: 0px;
@@ -167,6 +180,28 @@
 .text-normal {
   font-weight: normal;
   margin-block-start: 20px;
+}
+
+.section__text-link {
+  color: #F1B2CE;
+  text-decoration: none;
+}
+
+.section__text-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;   
+  text-decoration-color: #F1B2CE;
+}
+
+.section__text-link:focus-visible {
+  outline: none;
+  border: 1px solid #F1B2CE;
+}
+
+
+.text-shadow {
+  text-shadow: 1px 1px 0 #FF0070;
 }
 
 .gallery {
