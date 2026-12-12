@@ -4,7 +4,7 @@
   max-width: 1440px;
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   margin: 0;
-  padding: 10px;
+  padding: var(--page-padding);
   background-color: var(--page__background-color);
   background-image: var(--page__background-image);
   background-repeat: no-repeat;
@@ -114,12 +114,9 @@
 }
 
 .header__theme-menu-button:focus-visible {
-  outline: none;
   border-bottom: 1px solid #ff0070;
+  outline: none;
 }
-
-
-
 
 .header__title {
   margin: 0px;
@@ -145,15 +142,18 @@
   block-size: min-content;
 }
 
+.main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px;
+}
+
 .section {
-  padding: 0 0 50px 0;
   font-family: var(--font-family);
-  padding-bottom: 0px;
-  margin-block-end: 50px;
 }
 
 .section__title {
-  margin-bottom: 25px;
+  margin: 0px;
   color: #ff0070;
   font-weight: 700;
   font-size: 18px;
@@ -161,6 +161,7 @@
 }
 
 .section__subtitle {
+  margin-block-start: 20px;
   margin-block-end: 10px;
   color: #000028;
   font-weight: 700;
@@ -170,7 +171,7 @@
 
 .section__text {
   margin: 0;
-  margin-block-end: 25px;
+  
   color: #f1b2ce;
   font-weight: 400;
   font-size: 18px;
@@ -178,8 +179,12 @@
 }
 
 .text-normal {
-  font-weight: normal;
   margin-block-start: 20px;
+  font-weight: normal;
+}
+
+.no-margin-top {
+  margin-block-start: 0px;
 }
 
 .section__text-link {
@@ -188,15 +193,15 @@
 }
 
 .section__text-link:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;   
+  text-decoration: underline;   
   text-decoration-color: #F1B2CE;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
 
 .section__text-link:focus-visible {
-  outline: none;
   border: 1px solid #F1B2CE;
+  outline: none;
 }
 
 
@@ -208,11 +213,40 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 10px;
-  list-style: none;
-  padding: 0px;
   margin-block-start: 0px;
+  margin-bottom: 0px;
+  padding: 0px;
+  list-style: none;
+  place-items: center;
+
 }
 
 .gallery__item-img {
   width: 100%;
+}
+
+.footer {
+  margin-block-start: 25px;
+  display: grid;
+  place-content: center;
+  height: 100dvh;
+  min-height: 668px;
+}
+
+.footer__title {
+  margin: 0px;
+  
+  color: #db00ff;
+  font-family: var(--font-family), sans-serif;
+  font-weight: 700;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  letter-spacing: 0%;
+  text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+@media (width > 768px) {
+  .page {
+    --page-padding: 20px;
+  }
 }

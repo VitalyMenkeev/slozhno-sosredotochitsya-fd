@@ -67,7 +67,7 @@
         Или почему нам так сложно сконцентрироваться, особенно когда очень надо
       </p>
     </header>
-    <main>
+    <main class="main">
       <section class="section">
         <h2 class="section__title">Почему сосредоточиться так сложно</h2>
         <h3 class="section__subtitle title-decor">Многозадачность</h3>
@@ -182,13 +182,16 @@
         </p>
       </section>
       <section class="section">
-        <h3 class="section__subtitle title-decor">А можно в картинках?</h3>
+        <h3 class="section__subtitle title-decor no-margin-top">
+          А можно в картинках?
+        </h3>
         <ul class="gallery">
           <li class="gallery__item">
             <img
               src="./images/sunset.png"
               class="gallery__item-img"
               alt="Солнечный закат на фоне гор"
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -196,6 +199,7 @@
               src="./images/ice-cream.png"
               class="gallery__item-img"
               alt="Фруктовое мороженное в миске"
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -203,6 +207,7 @@
               src="./images/tape.png"
               class="gallery__item-img"
               alt="Аудиокассета с декоративными элементами"
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -210,6 +215,7 @@
               src="./images/books.png"
               class="gallery__item-img"
               alt="Чашка с надписью 'Читай больше' стоящая на стопке книг"
+              loading="lazy"
             />
           </li>
           <li class="gallery__item">
@@ -217,10 +223,14 @@
               src="./images/street.png"
               class="gallery__item-img"
               alt="Улица восточного мегаполиса в фиолетовых тонах"
+              loading="lazy"
             />
           </li>
         </ul>
       </section>
     </main>
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">focus</h2>
+    </footer>
   </body>
 </html>
