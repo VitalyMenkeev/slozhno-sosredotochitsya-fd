@@ -2,51 +2,102 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  padding: var(--padding);
   background-color: var(--background-color);
   background-image: var(--background-image);
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
-  padding: var(--padding);
 }
 
 .header {
-  block-size: 100vh;
-  min-block-size: 668px;
+  position: relative;
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
-  position: relative;
+  block-size: 100vh;
+  min-block-size: 668px;
 }
 
 .header__decoration-rec {
   position: absolute;
-  inset-block-start: 0;
-  inset-inline-end: 9px;
-  font-size: var(--font-size);
   color: var(--button-color);
   font-family: var(--font-family), monospace;
+  font-size: var(--font-size);
   text-transform: uppercase;
+  inset-block-start: 0;
+  inset-inline-end: 9px;
 }
 
 .header__decoration-rec::after {
   content: "";
   display: inline-block;
+  margin-inline-start: 10px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 4px 2px var(--accent-color);
   background-color: var(--button-color);
   inline-size: 9px;
   block-size: 9px;
-  border-radius: 50%;
-  box-shadow: 0px 0px 4px 2px var(--accent-color);
-  margin-inline-start: 10px;
 }
 
 .header__theme-menu {
   justify-self: end;
-  align-self: center;
+  align-self: start;
 }
 
 .header__theme-menu-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
   justify-content: center;
+  gap: 10px;
+  margin-block-start: 66px;
+}
+
+.header__theme-menu-button {
+  padding: 0 13px;
+  background: transparent;
+  border: none;
+  color: var(--button-color);
+  font-family: var(--font-family), sans-serif;
+  font-size: var(--font-size);
+  text-transform: lowercase;
+}
+
+.header__theme-menu-button_active {
+  pointer-events: none;
+  border: 1px solid var(--button-color);
+}
+
+.header__theme-menu-button:hover {
+  border: 1px solid var(--border-button);
+  cursor: pointer;
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom: 1px solid var(--button-color);
+}
+
+.decorated-zone::before {
+  content: "";
+  position: absolute;
+  border-top: 1px solid var(--button-color);
+  border-right: 1px solid var(--button-color);
+  inset-block-start: 0px;
+  inset-inline-end: 0px;
+  inline-size: 25.04px;
+  block-size: 25px;
+}
+
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  border-bottom: 1px solid var(--button-color);
+  border-left: 1px solid var(--button-color);
+  inset-block-end: 20px;
+  inset-inline-start: 0px;
+  inline-size: 25.04px;
+  block-size: 25px;
 }
