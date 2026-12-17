@@ -2,3 +2,10 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+.page {
+  --background-image: url("../images/cover-image-dark.png");
+  --background-color: #000532; /* усреднённый цвет фоновой картинки для предварительного показа */
+  --accent-color: #ff0070;
+  --font-family: "IBM Plex Mono";
+  --padding: 10px;
+}
