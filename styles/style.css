@@ -1,8 +1,10 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 .page {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
-  padding: var(--padding);
   background-color: var(--background-color);
   background-image: var(--background-image);
   background-position: center;
@@ -14,9 +16,9 @@
   position: relative;
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
+  padding: var(--padding);
   block-size: 100vh;
   min-block-size: 668px;
-  margin-block-end: 30px;
 }
 
 .header__decoration-rec {
@@ -25,8 +27,8 @@
   font-family: var(--font-family), monospace;
   font-size: var(--font-size);
   text-transform: uppercase;
-  inset-block-start: 0;
-  inset-inline-end: 9px;
+  inset-block-start: 10px;
+  inset-inline-end: 19px;
 }
 
 .header__decoration-rec::after {
@@ -86,8 +88,8 @@
   position: absolute;
   border-top: 1px solid var(--button-color);
   border-right: 1px solid var(--button-color);
-  inset-block-start: 0px;
-  inset-inline-end: 0px;
+  inset-block-start: 10px;
+  inset-inline-end: 10px;
   inline-size: 25.04px;
   block-size: 25px;
 }
@@ -97,14 +99,13 @@
   position: absolute;
   border-bottom: 1px solid var(--button-color);
   border-left: 1px solid var(--button-color);
-  inset-block-end: 20px;
-  inset-inline-start: 0px;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
   inline-size: 25.04px;
   block-size: 25px;
 }
 
 .header__title {
-  margin-block-end: 15px;
   color: var(--header__title-color);
   font-family: var(--font-family), monospace;
   font-weight: 700;
@@ -114,12 +115,11 @@
 }
 
 .header__subtitle {
+  align-self: center;
   font-family: var(--font-family);
+  font-weight: 700;
   font-size: var(--font-size);
   line-height: 23.4px;
-  align-self: start;
-  font-weight: 700;
-  margin-block-start: 38px;
   block-size: min-content;
 }
 
@@ -131,6 +131,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 50px;
+  padding: 0 var(--padding);
 }
 
 .content {
@@ -140,34 +141,64 @@
 }
 
 .content__title {
+  color: var(--accent-color);
   font-family: var(--font-family);
+  font-weight: 700;
   font-size: var(--font-size);
   line-height: 23.4px;
-  font-weight: 700;
-  color: var(--accent-color);
 }
 
 .content-card__title {
+  margin-block-end: 10px;
   font-family: var(--font-family);
+  font-weight: 700;
   font-size: var(--font-size);
   line-height: 23.4px;
-  font-weight: 700;
-  margin-block-end: 10px;
 }
 
 .content-card__text {
+  color: var(--text-color);
   font-family: var(--font-family);
+  font-weight: 400;
   font-size: var(--font-size);
   line-height: 23.4px;
-  font-weight: 400;
-  color: var(--text-color);
 }
 
 .content-card__subtitle {
-  font-family: var(--font-family);
-  font-size: var(--font-size);
-  line-height: 23.4px;
-  font-weight: 400;
   margin-block-start: 20px;
   margin-block-end: 10px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: var(--font-size);
+  line-height: 23.4px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.gallery__item {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.footer {
+  position: relative;
+  display: grid;
+  place-content: center;
+  height: 100vh;
+  min-height: 668px;
+}
+
+.footer__title {
+  color: var(--header__title-color);
+  font-family: var(--font-family), monospace;
+  font-weight: 700;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  text-shadow: 4px 4px 0 var(--accent-color);
 }
