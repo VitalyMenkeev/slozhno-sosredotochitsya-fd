@@ -16,7 +16,7 @@
   grid-template-rows: 1fr min-content 1fr;
   block-size: 100vh;
   min-block-size: 668px;
-  margin-block-end: 40px;
+  margin-block-end: 30px;
 }
 
 .header__decoration-rec {
@@ -125,4 +125,49 @@
 
 .title-decor {
   background-color: var(--accent-color);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 50px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.content__title {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 23.4px;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.content-card__title {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 23.4px;
+  font-weight: 700;
+  margin-block-end: 10px;
+}
+
+.content-card__text {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 23.4px;
+  font-weight: 400;
+  color: var(--text-color);
+}
+
+.content-card__subtitle {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 23.4px;
+  font-weight: 400;
+  margin-block-start: 20px;
+  margin-block-end: 10px;
 }
