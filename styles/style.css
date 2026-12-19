@@ -23,6 +23,7 @@
 
 .header__decoration-rec {
   position: absolute;
+  display: var(--header__decoration-rec);
   color: var(--button-color);
   font-family: var(--font-family), monospace;
   font-size: var(--font-size);
@@ -116,12 +117,12 @@
 
 .header__subtitle {
   align-self: center;
+  color: var(--subtitle-color);
   font-family: var(--font-family);
   font-weight: 700;
   font-size: var(--font-size);
   line-height: 23.4px;
   block-size: min-content;
-  color: var(--subtitle-color);
 }
 
 .title-decor {
@@ -151,11 +152,11 @@
 
 .content-card__title {
   margin-block-end: 10px;
+  color: var(--subtitle-color);
   font-family: var(--font-family);
   font-weight: 700;
   font-size: var(--font-size);
   line-height: 23.4px;
-  color: var(--subtitle-color);
 }
 
 .content-card__text {
@@ -174,11 +175,11 @@
 .content-card__subtitle {
   margin-block-start: 20px;
   margin-block-end: 10px;
+  color: var(--subtitle-color);
   font-family: var(--font-family);
   font-weight: 400;
   font-size: var(--font-size);
   line-height: 23.4px;
-  color: var(--subtitle-color);
 }
 
 .gallery {
@@ -213,14 +214,14 @@
 
 @media (width >= 768px) {
   .page {
-    gap: 60px;
     --padding: 20px;
+    gap: 60px;
   }
 
   .header {
+    grid-template-columns: repeat(2, 1fr);
     padding: var(--padding);
     min-block-size: 1024px;
-    grid-template-columns: repeat(2, 1fr);
   }
 
   .header__decoration-rec {
@@ -229,9 +230,9 @@
   }
 
   .header__theme-menu {
+    grid-column: span 2;
     align-self: center;
     margin-block-start: -70px;
-    grid-column: span 2;
   }
 
   .decorated-zone::before {
@@ -245,9 +246,9 @@
   }
 
   .header__title {
-    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
-    margin-inline-start: -20px;
     grid-column: span 2;
+    margin-inline-start: -20px;
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
   .header__subtitle {
@@ -298,10 +299,10 @@
   }
 
   .gallery__item {
+    object-fit: cover;
     inline-size: 100%;
     block-size: 100%;
     max-block-size: 100%;
-    object-fit: cover;
   }
 
   .gallery__item-sunset {
@@ -364,13 +365,13 @@
   }
 
   .content.section-column .content__title {
-    grid-row: 1;
     grid-column: 1;
+    grid-row: 1;
   }
 
   .content.section-column .content-card {
-    grid-row: 2;
     grid-column: auto;
+    grid-row: 2;
   }
 
   .gallery {

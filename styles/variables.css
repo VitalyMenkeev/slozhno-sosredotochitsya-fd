@@ -2,7 +2,7 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
-.page {
+:root {
   --background-image: url("../images/cover-image-dark.png");
   --background-color: #000532;
   --accent-color: #ff0070;
@@ -14,4 +14,5 @@
   --header__title-color: #db00ff;
   --text-color: #f1b2ce;
   --subtitle-color: #000028;
+  --header__decoration-rec: "inline-block";
 }
