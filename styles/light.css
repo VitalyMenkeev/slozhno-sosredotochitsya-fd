@@ -21,3 +21,19 @@
   --subtitle-color: #353430;
   --header__decoration-rec: none;
 }
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background-image: url("../images/cover-image-light.png");
+    --accent-color: #ff8dcb;
+    --font-family: "IBM Plex Mono";
+    --padding: 10px;
+    --font-size: 18px;
+    --button-color: #353430;
+    --border-button: #353430;
+    --header__title-color: #ffc2e6;
+    --text-color: #353430;
+    --subtitle-color: #353430;
+    --header__decoration-rec: none;
+  }
+}

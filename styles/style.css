@@ -172,6 +172,18 @@
   text-shadow: 2px 2px 0 var(--accent-color);
 }
 
+.text-link:hover {
+  border-bottom: 1px solid var(--text-color);
+}
+
+.text-link:focus {
+  outline: none;
+}
+
+.text-link:focus-visible {
+  outline: 1px solid var(--text-color);
+}
+
 .content-card__subtitle {
   margin-block-start: 20px;
   margin-block-end: 10px;
