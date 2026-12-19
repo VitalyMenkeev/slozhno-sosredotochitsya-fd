@@ -4,7 +4,7 @@
 */
 .page {
   --background-image: url("../images/cover-image-dark.png");
-  --background-color: #000532; /* усреднённый цвет фоновой картинки для предварительного показа */
+  --background-color: #000532;
   --accent-color: #ff0070;
   --font-family: "IBM Plex Mono";
   --padding: 10px;
@@ -13,4 +13,5 @@
   --border-button: rgba(255, 0, 112, 0.4);
   --header__title-color: #db00ff;
   --text-color: #f1b2ce;
+  --subtitle-color: #000028;
 }
