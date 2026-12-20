@@ -6,13 +6,14 @@
   --background-image: url("../images/cover-image-dark.png");
   --background-color: #000532;
   --accent-color: #ff0070;
-  --font-family: "IBM Plex Mono";
+  --font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   --padding: 10px;
   --font-size: 18px;
   --button-color: #ff0070;
-  --border-button: rgba(255, 0, 112, 0.4);
+  --border-button: #ff0070;
   --header__title-color: #db00ff;
   --text-color: #f1b2ce;
+  --content__title-color: #ff0070;
   --subtitle-color: #000028;
   --header__decoration-rec: "inline-block";
 }
