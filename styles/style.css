@@ -377,17 +377,20 @@
   }
 
   .content.section-column {
+    display: grid;
     grid-template-columns: repeat(auto-fit, minmax(315px, 1fr));
+    grid-auto-flow: row;
+    align-items: start;
   }
 
   .content.section-column .content__title {
-    grid-column: 1;
-    grid-row: 1;
+    grid-column: 1 / -1;
+    grid-row: auto;
   }
 
   .content.section-column .content-card {
     grid-column: auto;
-    grid-row: 2;
+    grid-row: auto;
   }
 
   .gallery {
